@@ -1,0 +1,99 @@
+date,campaign_name,channel,objective,impressions,clicks,ad_spend,conversions,revenue,data_source
+2026-11-01,Google_Search_Brand_Core,Google Ads,Conversions,14920,916,1298.68,73,7849.9,sample_simulated
+2026-11-01,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,24511,792,1976.93,32,4063.48,sample_simulated
+2026-11-01,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,36822,315,915.83,4,325.03,sample_simulated
+2026-11-01,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,15420,436,470.78,30,3308.25,sample_simulated
+2026-11-01,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,47787,653,1218.05,15,1488.47,sample_simulated
+2026-11-01,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,48189,312,627.96,2,154.39,sample_simulated
+2026-11-01,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,8999,116,611.13,5,1592.21,sample_simulated
+2026-11-02,Google_Search_Brand_Core,Google Ads,Conversions,13624,795,1069.6,55,6496.85,sample_simulated
+2026-11-02,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,22785,744,1835.66,32,4313.75,sample_simulated
+2026-11-02,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,42881,337,931.99,4,309.09,sample_simulated
+2026-11-02,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,16101,415,496.42,27,3011.72,sample_simulated
+2026-11-02,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,50507,702,1240.32,13,1158.83,sample_simulated
+2026-11-02,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,56890,368,798.43,3,229.85,sample_simulated
+2026-11-02,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,9053,110,577.7,5,1583.8,sample_simulated
+2026-11-03,Google_Search_Brand_Core,Google Ads,Conversions,14069,860,1218.44,59,6305.49,sample_simulated
+2026-11-03,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,22489,674,1654.27,31,4148.24,sample_simulated
+2026-11-03,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,42612,336,999.7,4,302.95,sample_simulated
+2026-11-03,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,16049,465,531.9,26,2808.47,sample_simulated
+2026-11-03,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,44497,643,1116.77,13,1195.78,sample_simulated
+2026-11-03,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,57854,368,745.52,2,161.09,sample_simulated
+2026-11-03,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,10069,125,652.87,7,2339.9,sample_simulated
+2026-11-04,Google_Search_Brand_Core,Google Ads,Conversions,15746,968,1265.13,64,7834.1,sample_simulated
+2026-11-04,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,23270,687,1604.01,32,3884.17,sample_simulated
+2026-11-04,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,44101,367,1078.09,4,334.68,sample_simulated
+2026-11-04,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,17995,516,558.88,31,3102.45,sample_simulated
+2026-11-04,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,48038,654,1087.54,12,1155.99,sample_simulated
+2026-11-04,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,51196,355,771.91,2,152.18,sample_simulated
+2026-11-04,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,8046,104,560.21,5,1493.18,sample_simulated
+2026-11-05,Google_Search_Brand_Core,Google Ads,Conversions,14329,887,1270.85,68,7786.83,sample_simulated
+2026-11-05,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,21326,643,1547.67,28,3309.67,sample_simulated
+2026-11-05,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,42074,358,968.91,4,307.46,sample_simulated
+2026-11-05,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,17643,477,560.79,32,3604.55,sample_simulated
+2026-11-05,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,41856,625,1052.44,11,1054.17,sample_simulated
+2026-11-05,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,51739,354,793.95,2,160.87,sample_simulated
+2026-11-05,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,8290,100,521.55,5,1514.14,sample_simulated
+2026-11-06,Google_Search_Brand_Core,Google Ads,Conversions,12121,744,1073.64,62,7413.61,sample_simulated
+2026-11-06,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,23388,771,1855.29,33,4407.84,sample_simulated
+2026-11-06,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,38367,301,809.15,4,315.53,sample_simulated
+2026-11-06,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,17718,476,518.49,32,3264.28,sample_simulated
+2026-11-06,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,40370,574,1057.17,11,1013.29,sample_simulated
+2026-11-06,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,53906,377,810.63,2,138.33,sample_simulated
+2026-11-06,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,7725,87,481.48,4,1281.3,sample_simulated
+2026-11-07,Google_Search_Brand_Core,Google Ads,Conversions,13631,856,1107.03,70,8327.44,sample_simulated
+2026-11-07,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,21640,631,1434.63,32,4028.88,sample_simulated
+2026-11-07,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,33662,269,784.13,4,316.79,sample_simulated
+2026-11-07,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,16914,438,507.59,28,2833.32,sample_simulated
+2026-11-07,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,38249,529,986.18,11,1117.4,sample_simulated
+2026-11-07,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,51908,336,751.2,2,140.62,sample_simulated
+2026-11-07,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,8533,107,556.17,5,1627.14,sample_simulated
+2026-11-08,Google_Search_Brand_Core,Google Ads,Conversions,14038,885,1180.13,64,7272.72,sample_simulated
+2026-11-08,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,21010,690,1645.31,29,3555.6,sample_simulated
+2026-11-08,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,37081,312,840.06,3,249.72,sample_simulated
+2026-11-08,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,13912,410,458.98,23,2651.31,sample_simulated
+2026-11-08,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,38135,516,859.21,10,877.21,sample_simulated
+2026-11-08,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,42800,264,532.11,2,154.34,sample_simulated
+2026-11-08,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,7632,89,480.9,5,1689.89,sample_simulated
+2026-11-09,Google_Search_Brand_Core,Google Ads,Conversions,11837,696,904.97,48,5582.91,sample_simulated
+2026-11-09,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,20469,589,1388.59,27,3235.74,sample_simulated
+2026-11-09,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,38969,289,872.64,3,259.52,sample_simulated
+2026-11-09,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,17181,518,620.89,35,3866.17,sample_simulated
+2026-11-09,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,45588,601,1057.06,13,1305.66,sample_simulated
+2026-11-09,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,48933,312,683.91,2,141.35,sample_simulated
+2026-11-09,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,8028,95,493.79,4,1252.64,sample_simulated
+2026-11-10,Google_Search_Brand_Core,Google Ads,Conversions,13438,817,1131.63,58,7149.02,sample_simulated
+2026-11-10,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,24231,749,1754.4,34,4594.71,sample_simulated
+2026-11-10,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,39445,331,947.67,4,316.88,sample_simulated
+2026-11-10,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,17454,465,549.33,32,3252.57,sample_simulated
+2026-11-10,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,46297,606,1094.01,11,1117.89,sample_simulated
+2026-11-10,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,47539,332,743.87,2,156.78,sample_simulated
+2026-11-10,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,9114,117,609.99,6,1795.6,sample_simulated
+2026-11-11,Google_Search_Brand_Core,Google Ads,Conversions,15147,890,1212.43,68,7777.44,sample_simulated
+2026-11-11,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,23282,752,1880.41,34,4421.35,sample_simulated
+2026-11-11,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,44137,332,895.48,3,252.21,sample_simulated
+2026-11-11,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,17028,498,586.43,29,3331.63,sample_simulated
+2026-11-11,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,50350,679,1165.66,13,1167.34,sample_simulated
+2026-11-11,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,50106,348,741.7,2,155.51,sample_simulated
+2026-11-11,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,9061,116,650.98,6,1882.02,sample_simulated
+2026-11-12,Google_Search_Brand_Core,Google Ads,Conversions,16871,1082,1552.97,72,8744.39,sample_simulated
+2026-11-12,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,24520,714,1734.77,34,4012.41,sample_simulated
+2026-11-12,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,40554,341,944.01,4,324.97,sample_simulated
+2026-11-12,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,16958,507,606.01,28,3264.49,sample_simulated
+2026-11-12,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,52977,716,1312.1,13,1333.62,sample_simulated
+2026-11-12,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,58342,388,786.37,3,208.04,sample_simulated
+2026-11-12,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,8601,97,544.1,4,1364.1,sample_simulated
+2026-11-13,Google_Search_Brand_Core,Google Ads,Conversions,15518,891,1119.56,58,6783.04,sample_simulated
+2026-11-13,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,25205,749,1885.53,29,3890.75,sample_simulated
+2026-11-13,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,44766,374,1095.46,5,379.83,sample_simulated
+2026-11-13,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,16366,431,495.96,29,3197.15,sample_simulated
+2026-11-13,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,52128,690,1247.16,13,1189.7,sample_simulated
+2026-11-13,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,58354,408,890.9,2,152.79,sample_simulated
+2026-11-13,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,8084,103,572.52,4,1196.38,sample_simulated
+2026-11-14,Google_Search_Brand_Core,Google Ads,Conversions,13267,886,1189.16,72,8460.71,sample_simulated
+2026-11-14,Google_Search_NonBrand_HighIntent,Google Ads,Conversions,22954,671,1710.96,28,3628.74,sample_simulated
+2026-11-14,Google_PMax_Generic_Broad,Google Ads,Traffic & Scale,40839,335,1013.64,4,328.44,sample_simulated
+2026-11-14,Meta_Retargeting_CartAbandoners,Meta Ads,Conversions,16531,461,501.89,25,2604.13,sample_simulated
+2026-11-14,Meta_Prospecting_Lookalike_2Pct,Meta Ads,Lead Gen,43986,609,1082.31,13,1217.57,sample_simulated
+2026-11-14,Meta_Display_Cold_Broad_Test,Meta Ads,Awareness,52160,324,705.21,2,138.87,sample_simulated
+2026-11-14,LinkedIn_ABM_DecisionMakers,LinkedIn Ads,B2B Demo Requests,8546,102,529.64,5,1616.84,sample_simulated
