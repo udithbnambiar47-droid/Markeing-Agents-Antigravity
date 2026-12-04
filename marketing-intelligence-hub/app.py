@@ -31,6 +31,14 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
+
+
+def get_default_model() -> str:
+    """Use GEMINI_MODEL if it is a supported model, otherwise the first in the list."""
+    env_model = os.getenv("GEMINI_MODEL", "").strip()
+    return env_model if env_model in GEMINI_MODELS else GEMINI_MODELS[0]
+
 
 # ---------------------------------------------------------------------------
 # Shared Helpers
@@ -46,7 +54,7 @@ def get_db() -> DatabaseManager:
 
 def get_llm_client() -> GeminiClient:
     session_key = st.session_state.get("hub_api_key", "").strip()
-    model = st.session_state.get("hub_model", os.getenv("GEMINI_MODEL", "gemini-2.5-flash"))
+    model = st.session_state.get("hub_model", get_default_model())
     return GeminiClient(api_key=session_key if session_key else None, model=model)
 
 
@@ -205,12 +213,16 @@ def page_assistant() -> None:
         budget = c2.number_input("Monthly Budget (USD)", min_value=0, value=15000, step=500)
         goal = c2.text_input("Primary Goal", value="Maximize conversions with ROAS >= 2.5x")
         mode = st.radio("Routing Mode", ["Automatic Routing", "Manual Agent Selection"], horizontal=True)
-        selected = None
-        if mode == "Manual Agent Selection":
-            selected = st.multiselect("Specialist Agents", list(AGENT_REGISTRY.keys()), default=["strategist", "paid_ads", "analytics", "optimisation"])
+        # Always shown: widgets inside a form don't rerun the page when the radio changes.
+        manual_agents = st.multiselect(
+            "Specialist Agents (used in Manual mode)",
+            list(AGENT_REGISTRY.keys()),
+            default=["strategist", "paid_ads", "analytics", "optimisation"],
+        )
         submitted = st.form_submit_button("Run Master Orchestrator", type="primary", disabled=not has_key)
 
     if submitted and prompt.strip():
+        selected = manual_agents if mode == "Manual Agent Selection" else None
         orch = get_orchestrator()
         with st.spinner("Running Master Orchestrator..."):
             resp = orch.run(
@@ -583,7 +595,12 @@ with st.sidebar:
     st.caption("Multi-Agent Performance Marketing Platform")
     st.divider()
     st.text_input("Session Gemini API Key Override", type="password", key="hub_api_key")
-    st.selectbox("Gemini Model", ["gemini-2.5-flash", "gemini-2.5-pro", "gemini-2.0-flash"], key="hub_model")
+    st.selectbox(
+        "Gemini Model",
+        GEMINI_MODELS,
+        index=GEMINI_MODELS.index(get_default_model()),
+        key="hub_model",
+    )
     client = get_llm_client()
     st.write(f"- AI Agents Ready: **{'Yes' if client.is_configured else 'Needs API Key'}**")
     st.write("- Autonomous Ad Spend: **Disabled**")
